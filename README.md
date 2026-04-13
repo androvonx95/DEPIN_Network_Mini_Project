@@ -1,5 +1,6 @@
-<img width="1920" height="1156" alt="client_node" src="https://github.com/user-attachments/assets/48e4e534-7046-43c9-9a5a-bf0aa9a9412d" /># Decentralized Physical Infrastructure Network (DePIN) for Distributed Compute
+# Decentralized Physical Infrastructure Network (DePIN) for Distributed Compute
 
+<img width="1920" height="1156" alt="client_node" src="https://github.com/user-attachments/assets/48e4e534-7046-43c9-9a5a-bf0aa9a9412d" />
 A lightweight, localized DePIN prototype built for edge computing and IoT environments. This project enables dynamic pooling of idle compute resources across a local network using UDP Multicast discovery, latency-weighted routing, and cryptographic verification.
 
 Built as a Mini Project for the Department of Computer Science and Engineering at Shiv Nadar University Chennai.
