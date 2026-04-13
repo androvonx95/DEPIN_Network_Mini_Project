@@ -1,4 +1,4 @@
-# Decentralized Physical Infrastructure Network (DePIN) for Distributed Compute
+<img width="1920" height="1156" alt="client_node" src="https://github.com/user-attachments/assets/48e4e534-7046-43c9-9a5a-bf0aa9a9412d" /># Decentralized Physical Infrastructure Network (DePIN) for Distributed Compute
 
 A lightweight, localized DePIN prototype built for edge computing and IoT environments. This project enables dynamic pooling of idle compute resources across a local network using UDP Multicast discovery, latency-weighted routing, and cryptographic verification.
 
@@ -25,22 +25,24 @@ Here is the system in action across a local Wi-Fi hotspot:
 ### 1. Provider Node Initialization
 *The provider node spins up its Flask API and begins broadcasting its presence via UDP every 3 seconds.*
 <br>
-![Provider Node Initialization](PROVIDER_NODE_SERVER.png)
+<img width="1920" height="1156" alt="client_node" src="https://github.com/user-attachments/assets/9a079574-f739-430b-a718-f921f716508a" />
 
 ### 2. Swarm Client Discovery & Routing
 *The dispatcher client dynamically discovers active nodes on the network, calculates latency, and routes the task.*
 <br>
-![Swarm Client Discovery](CLIENT.png)
+<img width="1920" height="1156" alt="client_node" src="https://github.com/user-attachments/assets/ec06be0b-16d3-4d5b-a871-ca999d035a37" />
 
 ### 3. Node Task Handling
 *The provider node receives the incoming compute request from the dispatcher.*
 <br>
 ![Node Server Request Handling](NODE_SERVER_0.png)
+<img width="1444" height="792" alt="provider_node2" src="https://github.com/user-attachments/assets/4b993fb3-2a91-485e-9b4b-49d7da355fa6" />
 
 ### 4. Execution & Verification
 *The node executes the Dockerized task and generates the output to be hashed for the ZK-Receipt.*
 <br>
 ![Node Execution Logs](NODE_SERVER_1.png)
+<img width="1444" height="792" alt="provider_node3" src="https://github.com/user-attachments/assets/c00f3851-4816-47e0-a9e2-0b61683448eb" />
 
 ## 🛠️ Prerequisites
 
